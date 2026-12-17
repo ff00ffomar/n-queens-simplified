@@ -1,6 +1,8 @@
-# N-Queens Visualizer
+# N-Queens Visualizer — النسخة المبسطة
 
-برنامج بواجهة رسومية بـ Python و Tkinter بيحل مسألة N-Queens بالـ DFS مع Backtracking، وبيعرض كل خطوة على الشاشة. القطعة اللي بتتحط على البورد صورة خوخة (`peach.png`).
+دي النسخة المبسطة من المشروع: ٣ ملفات بايثون بس (`main.py` و `board.py` و `dfs.py`) + `peach.png`. من غير Pillow ومن غير أنيميشن تلقائي، عشان الكود يبقى أسهل في الشرح سطر بسطر.
+
+النسخة الأصلية (٧ ملفات، فيها `design.py` و `solver.py` وسلايدر سرعة وأنيميشن) موجودة في ريبو تاني: `ff00ffomar/N-Queens-Visualizer`.
 
 ## المتطلبات
 
